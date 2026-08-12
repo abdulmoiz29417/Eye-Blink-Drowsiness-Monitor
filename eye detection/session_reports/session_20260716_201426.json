@@ -1,0 +1,10 @@
+{
+  "start_time_str": "2026-07-16 20:13:55",
+  "end_time_str": "2026-07-16 20:14:25",
+  "duration_seconds": 29.50476574897766,
+  "total_blinks": 14,
+  "blinks_per_minute": 28.46997692327403,
+  "warning_count": 1,
+  "alarm_count": 1,
+  "session_status": "Completed - emergency drowsiness alarm(s) triggered"
+}
